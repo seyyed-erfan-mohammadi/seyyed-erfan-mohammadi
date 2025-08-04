@@ -1,16 +1,28 @@
-## Hi there 👋
+## 👋 Hi there, I'm Erfan
 
-<!--
-**seyyed-erfan-mohammadi/seyyed-erfan-mohammadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hold an MSc degree in Biomedical Engineering, specializing in Magnetoencephalography (MEG). I completed my master's at Shahid Beheshti University (SBU), where I developed an automatic preprocessing pipeline ([MEGAP](https://megap.gitbook.io/megap)) for MEG data. Earlier in my undergraduate studies, I explored white matter alterations in OCD using diffusion tensor imaging (DTI). My research integrates neuroimaging, data processing, and cognitive neuroscience to address challenges in large-scale brain data analysis.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🔬 Research Interest
+
+My research centers on brain activity mapping, particularly improving the accuracy and automation of MEG data preprocessing and source reconstruction. I aim to design robust pipelines that handle large-scale neuroimaging datasets efficiently. Through spatial and temporal analysis of brain dynamics, I seek to better understand how internal neural representations change during various cognitive and psychiatric states.
+
+
+## 🚧 Ongoing Project
+
+Currently, I am enhancing the MEGAP pipeline with modules for advanced source reconstruction, MRI preprocessing, and fully automated MRI–MEG coregistration. This work aims to improve scalability and usability for large-scale MEG datasets in both research and clinical applications.
+
+
+## 🌐 Links
+
+
+- ✉️ Email: erfanmohammadi888@yahoo.com  
+- 🌐 Website: seyyed-erfan-mohammadi.github.io  
+- 💼 LinkedIn: linkedin.com/in/seyyed-erfan-mohammadi  
+- 🧪 ORCID: orcid.org/0009-0004-0145-0537  
+- 📚 Google Scholar: scholar.google.com  
+- 📖 ResearchGate: researchgate.net/profile/Seyyed-Erfan-Mohammadi  
+- 📘 MEGAP Docs: megap.gitbook.io/megap  
+- 🌀 Bluesky: bsky.app/profile/erfanmohammadi.bsky.social
+
