@@ -17,12 +17,11 @@ Currently, I am enhancing the MEGAP pipeline with modules for advanced source re
 ## 🌐 Links
 
 
-- ✉️ Email: erfanmohammadi888@yahoo.com  
-- 🌐 Website: seyyed-erfan-mohammadi.github.io  
-- 💼 LinkedIn: linkedin.com/in/seyyed-erfan-mohammadi  
-- 🧪 ORCID: orcid.org/0009-0004-0145-0537  
-- 📚 Google Scholar: scholar.google.com  
-- 📖 ResearchGate: researchgate.net/profile/Seyyed-Erfan-Mohammadi  
-- 📘 MEGAP Docs: megap.gitbook.io/megap  
-- 🌀 Bluesky: bsky.app/profile/erfanmohammadi.bsky.social
-
+- ✉️ Email: [erfanmohammadi888@yahoo.com](mailto:erfanmohammadi888@yahoo.com)  
+- 🌐 Website: [https://seyyed-erfan-mohammadi.github.io/](https://seyyed-erfan-mohammadi.github.io/)  
+- 💼 LinkedIn: [https://www.linkedin.com/in/seyyed-erfan-mohammadi](https://www.linkedin.com/in/seyyed-erfan-mohammadi)  
+- 🧪 ORCID: [https://orcid.org/0009-0004-0145-0537](https://orcid.org/0009-0004-0145-0537)  
+- 📚 Google Scholar: [https://scholar.google.com/citations?user=vN91_VUAAAAJ&hl=en&oi=ao](https://scholar.google.com/citations?user=vN91_VUAAAAJ&hl=en&oi=ao)  
+- 📖 ResearchGate: [https://researchgate.net/profile/Seyyed-Erfan-Mohammadi](https://researchgate.net/profile/Seyyed-Erfan-Mohammadi)  
+- 📘 MEGAP Documentation: [https://megap.gitbook.io/megap](https://megap.gitbook.io/megap)  
+- 🌀 Bluesky: [https://bsky.app/profile/erfanmohammadi.bsky.social](https://bsky.app/profile/erfanmohammadi.bsky.social)
