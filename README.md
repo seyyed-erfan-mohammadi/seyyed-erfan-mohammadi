@@ -24,4 +24,4 @@ Currently, I am enhancing the MEGAP pipeline with modules for advanced source re
 - 📚 Google Scholar: [https://scholar.google.com/citations?user=vN91_VUAAAAJ&hl=en&oi=ao](https://scholar.google.com/citations?user=vN91_VUAAAAJ&hl=en&oi=ao)  
 - 📖 ResearchGate: [https://researchgate.net/profile/Seyyed-Erfan-Mohammadi](https://researchgate.net/profile/Seyyed-Erfan-Mohammadi)  
 - 📘 MEGAP Documentation: [https://megap.gitbook.io/megap](https://megap.gitbook.io/megap)  
-- 🌀 Bluesky: [https://bsky.app/profile/erfanmohammadi.bsky.social](https://bsky.app/profile/erfanmohammadi.bsky.social)
+- 🌀 Bluesky: [https://bsky.app/profile/erfanmohammadii.bsky.social](https://bsky.app/profile/erfanmohammadii.bsky.social)
